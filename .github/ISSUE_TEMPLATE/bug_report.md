@@ -27,7 +27,7 @@ If applicable, add screenshots to help explain the problem.
 
 ## Environment
 
-- **URL:** (e.g., https://dimalshaperera.dev/ or localhost)
+- **URL:** (e.g., https://www.dimalshaperera.dev/ or localhost)
 - **OS:** (e.g., Windows 11, macOS, Android, iOS)
 - **Browser:** (e.g., Chrome, Firefox, Safari)
 - **Viewport / Device:** (e.g., Desktop 1440px, iPhone 15)

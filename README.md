@@ -1,6 +1,6 @@
 # 🚀 Dimalsha Perera — Personal Portfolio
 
-[![Live Site](https://img.shields.io/badge/Live%20Site-dimalshaperera.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://dimalshaperera.dev/)
+[![Live Site](https://img.shields.io/badge/Live%20Site-www.dimalshaperera.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.dimalshaperera.dev/)
 [![Next.js](https://img.shields.io/badge/Next.js-14.2.3-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-18-149eca?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -18,8 +18,8 @@ This portfolio is deployed across **Vercel** and **Netlify**, served on the cust
 
 | Environment | Platform | URL | Status |
 | :--- | :--- | :--- | :--- |
-| **Primary Domain** | Custom Domain (DNS) | [dimalshaperera.dev](https://dimalshaperera.dev/) | Production |
-| **Production Host 1** | Vercel | [dimalshaperera.dev](https://dimalshaperera.dev/) | Active |
+| **Primary Domain** | Custom Domain (DNS) | [www.dimalshaperera.dev](https://www.dimalshaperera.dev/) | Production |
+| **Production Host 1** | Vercel | [dimalshaperera.vercel.app](https://dimalshaperera.vercel.app/) | Active |
 | **Production Host 2** | Netlify | [dimalshaperera.netlify.app](https://dimalshaperera.netlify.app/) | Active |
 
 > For full hosting, DNS, and build configuration details, see [DEPLOYMENT.md](./DEPLOYMENT.md).
@@ -204,7 +204,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 **Dimalsha Perera** — Full-Stack Software Engineer
 
-- 🌐 Website: [dimalshaperera.dev](https://dimalshaperera.dev/)
+- 🌐 Website: [www.dimalshaperera.dev](https://www.dimalshaperera.dev/)
 - 💼 LinkedIn: [linkedin.com/in/msdimalsha-perera](https://www.linkedin.com/in/msdimalsha-perera)
 - 🐙 GitHub: [github.com/perera99-msd](https://github.com/perera99-msd)
 - 📅 Book a Call: [cal.com/msd-perera](https://cal.com/msd-perera)
