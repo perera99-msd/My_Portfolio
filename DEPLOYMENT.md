@@ -1,6 +1,6 @@
 # 🚀 Deployment Guide
 
-This portfolio is built with **Next.js 14 (App Router)** and is deployed across both **Vercel** and **Netlify**, with the primary custom domain served at **[dimalshaperera.dev](https://dimalshaperera.dev/)**.
+This portfolio is built with **Next.js 14 (App Router)** and is deployed across both **Vercel** and **Netlify**, with the primary custom domain served at **[www.dimalshaperera.dev](https://www.dimalshaperera.dev/)**.
 
 ---
 
@@ -8,8 +8,8 @@ This portfolio is built with **Next.js 14 (App Router)** and is deployed across 
 
 | Target | Host | URL | Branch |
 | :--- | :--- | :--- | :--- |
-| **Primary Domain** | Custom Domain (DNS) | [https://dimalshaperera.dev/](https://dimalshaperera.dev/) | `main` |
-| **Vercel Deployment** | Vercel | [https://dimalshaperera.dev/](https://dimalshaperera.dev/) | `main` |
+| **Primary Domain** | Custom Domain (DNS) | [https://www.dimalshaperera.dev/](https://www.dimalshaperera.dev/) | `main` |
+| **Vercel Deployment** | Vercel | [https://dimalshaperera.vercel.app/](https://dimalshaperera.vercel.app/) | `main` |
 | **Netlify Deployment** | Netlify | [https://dimalshaperera.netlify.app/](https://dimalshaperera.netlify.app/) | `main` |
 
 ---
@@ -34,7 +34,7 @@ Both platforms auto-detect Next.js from [`package.json`](./package.json) and use
 1. Import [`perera99-msd/My_Portfolio`](https://github.com/perera99-msd/My_Portfolio) in the [Vercel Dashboard](https://vercel.com/new).
 2. Keep the auto-detected **Next.js** framework preset (`npm run build`).
 3. Set the production branch to **`main`**.
-4. Under **Settings → Domains**, attach the custom domain `dimalshaperera.dev` (and `www.dimalshaperera.dev` if redirecting) and configure the DNS `A` / `CNAME` records provided by Vercel.
+4. Under **Settings → Domains**, attach the custom domain `www.dimalshaperera.dev` (with apex `dimalshaperera.dev` redirecting) alongside `dimalshaperera.vercel.app` using the DNS `A` / `CNAME` records provided by Vercel.
 5. Every push to `main` triggers a production deployment; pull requests automatically generate preview deployments.
 
 ---
