@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-Security updates are actively maintained on the default `main` branch and deployed to [dimalshaperera.dev](https://dimalshaperera.dev/).
+Security updates are actively maintained on the default `main` branch and deployed to [www.dimalshaperera.dev](https://www.dimalshaperera.dev/).
 
 | Version / Branch | Supported |
 | :--- | :--- |

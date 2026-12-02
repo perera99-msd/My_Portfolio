@@ -1,6 +1,6 @@
 # 🤝 Contributing Guide
 
-Thank you for your interest in contributing to **Dimalsha Perera's Portfolio** ([dimalshaperera.dev](https://dimalshaperera.dev/)). Please review these guidelines before submitting issues or pull requests.
+Thank you for your interest in contributing to **Dimalsha Perera's Portfolio** ([www.dimalshaperera.dev](https://www.dimalshaperera.dev/)). Please review these guidelines before submitting issues or pull requests.
 
 By participating in this project, you agree to abide by our [Code of Conduct](./CODE_OF_CONDUCT.md).
 
@@ -42,7 +42,7 @@ npm run dev
 
 ## 🌿 Branching Strategy
 
-- **`main`** — Default production branch (deployed to [dimalshaperera.dev](https://dimalshaperera.dev/) via Vercel and Netlify)
+- **`main`** — Default production branch (deployed to [www.dimalshaperera.dev](https://www.dimalshaperera.dev/) via Vercel and Netlify)
 - **`develop`** — Optional integration/staging branch
 - **Topic branches** — Create a descriptive branch from `main` for every change:
   - `feat/<short-description>` — New features or sections
